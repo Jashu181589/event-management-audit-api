@@ -1,0 +1,20 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440101",
+    "title": "Service Bootstrapped",
+    "category": "system",
+    "severity": "info",
+    "weight": 1,
+    "timestamp": "2026-12-26T08:00:00Z",
+    "source": "runtime"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440102",
+    "title": "Payment Latency Spike",
+    "category": "performance",
+    "severity": "warn",
+    "weight": 5,
+    "timestamp": "2026-12-27T11:30:00Z",
+    "source": "gateway"
+  }
+]
